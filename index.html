@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="icon" type="image/png" href="assets/Qiskit_02.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CDN Bootstrap (vínculo)-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!--Google font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+
+  <!--CDN Bootstrap icons-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!--Ícono página / Favicon-->
+  <link rel="shortcut icon" href="/assets/pink-slash.png" type="image/x-icon" fill="red">
+
+  <!--Enlace con style.css-->
+  <link rel="stylesheet" href="style.css">
+
+  <title>Qiskit Fall Fest</title>
+
+</head>
+
+<body>
+  <!--Header obtenido de Bootstrap-->
+  <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+    <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+      <svg class="bi me-2" width="40" height="32">
+        <use xlink:href="#bootstrap"></use>
+      </svg>
+      <span class="fs-4"> Revista DsCIence</span>
+    </a>
+
+
+    <ul class="nav nav-pills">
+      <li class="nav-item"><a href="#sobre-mi" class="nav-link">Inicio</a></li>
+      <li class="nav-item"><a href="#conferencias" class="nav-link">Conferencias</a></li>
+      <li class="nav-item"><a href="#talleres" class="nav-link">Talleres</a></li>
+      <li class="nav-item"><a id="nav-button" href="#registro" class="nav-link active" aria-current="page">Registro</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <!--Agrupo con section los diferentes elementos en main-->
+    <section id="sobre-mi">
+      <div class="px-4 py-5 my-5 text-center">
+        <img style="border-radius: 10px;" class="d-block mx-auto mb-4" src="/assets/Qiskit_03.png" alt="" width="150"> <!--add rounded-circle if I want circular image-->
+        <h1 class="name display-5 fw-bold text-body-emphasis">Qiskit Fall Fest 2025</h1>
+        <h2 id="app"></h2> 
+        <!-- Se cambió este h2 por el h2 de arriba:-->
+        <div class="col-lg-6 mx-auto">
+          <p class="lead mb-4">Es una colección de eventos sobre computación cuántica 
+            que permite a estudiantes, investigadores y profesionales de la industria 
+            participar en diversas actividades relacionadas con la cuántica, incluyendo 
+            retos cuánticos, hackatones, concursos de programación, talleres, eventos sociales y mucho más.</p>
+          <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+            <a href="https://research.ibm.com/events/qiskit-fall-fest-2025" class="btn btn-outline-secondary btn-lg px-4" role="button">
+                    Más Info.
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conferencias">
+      <div class="container px-4 py-5" id="custom-cards">
+        <h2 style="color:#604CC3" class="pb-2 border-bottom">Conferencias</h2>
+
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+
+          <div class="col">
+            <div class="img-proyecto1 card card-cover h-100 overflow-hidden text-bg-secondary rounded-4 shadow-lg">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-black text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Comunicación con Neutrinos</h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#80C4E9">Dr. Julián Félix Váldez</small>
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg class="bi me-2" width="3em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#000102">Horario</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="img-proyecto1 card card-cover h-100 overflow-hidden text-bg-secondary rounded-4 shadow-lg">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-black text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Conferencia 2</h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#80C4E9">Ponente</small>
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#000102">Horario</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="img-proyecto1 card card-cover h-100 overflow-hidden text-bg-secondary rounded-4 shadow-lg">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-black text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Conferencia 3</h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#80C4E9">Ponente</small>
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#000102">Horario</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+    </section>
+
+    <section id="talleres">
+          <div class="container px-4 py-5" id="custom-cards">
+        <h2 style="color:#604CC3" class="pb-2 border-bottom">Talleres</h2>
+
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+
+          <div class="col">
+            <div class="img-proyecto1 card card-cover h-100 overflow-hidden text-bg-secondary rounded-4 shadow-lg">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-black text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Creación de Circuitos Cuánticos</h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#80C4E9">Dr. Carlos Wiechers Medina</small>
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg class="bi me-2" width="3em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#000102">Horario</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="img-proyecto1 card card-cover h-100 overflow-hidden text-bg-secondary rounded-4 shadow-lg">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-black text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Taller 2</h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#80C4E9">Ponente</small>
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#000102">Horario</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="img-proyecto1 card card-cover h-100 overflow-hidden text-bg-secondary rounded-4 shadow-lg">
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-black text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">Taller 3</h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#80C4E9">Ponente</small>
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg class="bi me-2" width="1em" height="1em">
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small style="color:#000102">Horario</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+    </section>
+
+    <section id="registro">
+      <div class="container my-5">
+        <div class="p-5 text-center bg-body-tertiary rounded-3">
+          <!--Ícono Jumbotron-->
+          <!--<i class="bi bi-envelope" style="height:100px; width:100px;"></i>-->
+          <i class="bi bi-laptop-fill" style="font-size:5em; color:#F075AA;"></i>
+          <h1 class="text-body-emphasis">¡Regístrate aquí!</h1>
+          <p class="col-lg-8 mx-auto fs-5 text-muted">
+            Da click aquí para registrarte a las actividades
+          </p>
+          <div class="d-inline-flex gap-2 mb-5">
+            <a href="mailto:a.pinzonarzola@ugto.mx">
+            <button class="btn btn-outline-secondary btn-lg px-4 rounded-pill" type="button">
+              Registro
+            </button>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--Footer-->
+  <footer class="py-3 my-4">
+    <ul class="nav justify-content-center border-bottom bg-muted pb-3 mb-3">
+      <li class="nav-item">
+        <a href="https://github.com/DsCIenceUG/Qiskit-Fall-Fest-2025" target="_blank" class="nav-link px-2 text-body-secondary icon-footer">
+          <i class="bi bi-github"></i>
+        </a>
+      </li>
+     
+      <li class="nav-item">
+        <a href="https://www.instagram.com/revista_dscience/?igsh=MThpczZzNWt5dTlkYw%3D%3D" target="_blank" class="nav-link px-2 text-body-secondary icon-footer">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </li>
+
+      <li class="nav-item">
+        <a href="https://www.facebook.com/people/Revista-DSCIence/100091361100082/" target="_blank" class="nav-link px-2 text-body-secondary icon-footer">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </li>
+
+    </ul>
+    <p class="text-center">Evento organizado por la <a href="https://www.dscience.ugto.mx/index.php/dscience" target="_blank"> Revista DsCIence </a> </p>
+  </footer>
+
+  <!--Script de JS Typewritter effect-->
+  <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+  <!--Script JS-->
+  <script src="main.js"></script>
+
+  <!--Script Bootstrap, ¡siempre al final!-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
